@@ -1,0 +1,13 @@
+{
+  "success": false,
+  "error": {
+    "code": "COMMAND_FAILED",
+    "message": "Could not confirm the session app is full screen without a blocking system prompt.",
+    "hint": "Check for a system prompt and bring the session app to full screen.",
+    "details": {
+      "reason": "voiceover_app_not_foreground",
+      "dispatched": "no",
+      "runnerErrorCode": "VOICEOVER_APP_NOT_FOREGROUND"
+    }
+  }
+}

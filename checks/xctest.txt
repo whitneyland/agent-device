@@ -1,0 +1,14 @@
+ef1888e97b5e19915098105d86362ace3d5910b7
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testEveryCommandDeclaresEveryRunnerSideDecisionTogether]' passed (0.033 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testEveryRunnerCommandTypeHasAProductionRequest]' passed (0.185 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testEveryRunnerRequestFieldHasAProductionRequest]' passed (0.215 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testKeyboardPressRefusesBlockedOrUnreadableSystemPromptsBeforeActivation]' passed (0.174 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testKeyboardPressSendsShortcutWhileTheAppIsBusy]' passed (9.485 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testKeyboardPressValidatesInputBeforeRequiringAnApp]' passed (0.013 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testProductionRunnerRequestsDecodeWithoutDroppingAKey]' passed (0.222 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testQueuedReadOnlyTraitsMatchTheDaemonParityFixture]' passed (0.168 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testRunnerSurfacePreparationMatchesTheSharedPolicyFixture]' passed (0.193 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testVoiceOverFullScreenFallbackRejectsPartialOrUnmeasuredFrames]' passed (0.209 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testVoiceOverRefusesBlockedAndUnreadablePromptsBeforeReadingOrMoving]' passed (6.010 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testVoiceOverSpeechRejectsMissingAndInactiveTargets]' passed (0.015 seconds).
+Test Case '-[AgentDeviceRunnerUITests.RunnerTests testVoiceOverTraitsMatchEachAction]' passed (0.121 seconds).

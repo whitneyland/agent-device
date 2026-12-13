@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "error": {
+    "code": "UNSUPPORTED_OPERATION",
+    "message": "VoiceOver activation requires a physical iPhone or iPad.",
+    "hint": "This command is not available for the selected platform/device.",
+    "details": {
+      "reason": "unsupported-device-kind",
+      "dispatched": "no"
+    }
+  }
+}

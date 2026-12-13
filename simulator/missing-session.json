@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "error": {
+    "code": "SESSION_NOT_FOUND",
+    "message": "VoiceOver needs an open app session.",
+    "hint": "Run open <app> first. Use the same session name for VoiceOver.",
+    "details": {
+      "dispatched": "no"
+    }
+  }
+}

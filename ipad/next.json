@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "data": {
+    "action": "next",
+    "enabled": true,
+    "dispatched": true,
+    "speechBefore": "VoiceOver Fixture First stop Button",
+    "speechAfter": "Second stop Button"
+  }
+}

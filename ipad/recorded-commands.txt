@@ -1,0 +1,7 @@
+voiceover "status"
+voiceover "speech"
+voiceover "next"
+voiceover "speech"
+voiceover "activate"
+voiceover "previous"
+voiceover "speech"

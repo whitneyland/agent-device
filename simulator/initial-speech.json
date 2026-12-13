@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "data": {
+    "action": "speech",
+    "enabled": false,
+    "dispatched": false
+  }
+}

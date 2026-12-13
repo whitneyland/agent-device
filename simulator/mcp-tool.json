@@ -1,0 +1,111 @@
+{
+  "name": "voiceover",
+  "title": "Navigate VoiceOver and inspect its speech",
+  "annotations": {
+    "readOnlyHint": false,
+    "destructiveHint": true
+  },
+  "description": "Test VoiceOver in an open iOS or iPadOS 27 or later session served by the Apple runner. Read its state and speech, move focus, and activate the focused element on a physical device. Times out after 90s.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "session": {
+        "type": "string",
+        "description": "Session name."
+      },
+      "platform": {
+        "type": "string",
+        "enum": [
+          "apple",
+          "android",
+          "harmonyos",
+          "vega",
+          "linux",
+          "web",
+          "ios",
+          "macos"
+        ],
+        "description": "Device platform."
+      },
+      "deviceTarget": {
+        "type": "string",
+        "enum": [
+          "mobile",
+          "tv",
+          "desktop"
+        ],
+        "description": "Device form factor."
+      },
+      "device": {
+        "type": "string",
+        "description": "Device name; ids go in udid or serial."
+      },
+      "udid": {
+        "type": "string",
+        "description": "Apple device or simulator UDID."
+      },
+      "serial": {
+        "type": "string",
+        "description": "Android, HarmonyOS, or Vega VVD serial."
+      },
+      "action": {
+        "type": "string",
+        "enum": [
+          "status",
+          "speech",
+          "next",
+          "previous",
+          "activate"
+        ],
+        "description": "VoiceOver operation to perform."
+      },
+      "noRecord": {
+        "type": "boolean",
+        "description": "Do not record this action."
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "action": {
+        "type": "string",
+        "enum": [
+          "status",
+          "speech",
+          "next",
+          "previous",
+          "activate"
+        ]
+      },
+      "enabled": {
+        "type": "boolean",
+        "description": "VoiceOver state after the command."
+      },
+      "dispatched": {
+        "type": "boolean",
+        "description": "Whether this command sent an action to VoiceOver."
+      },
+      "speechBefore": {
+        "type": "string",
+        "description": "VoiceOver speech observed before the action, when available."
+      },
+      "speechAfter": {
+        "type": "string",
+        "description": "VoiceOver speech observed after the action, when available."
+      }
+    },
+    "required": [
+      "action",
+      "enabled",
+      "dispatched"
+    ]
+  },
+  "_meta": {
+    "anthropic/searchHint": "accessibility a11y screen reader"
+  }
+}

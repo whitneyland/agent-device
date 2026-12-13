@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "data": {
+    "currentUptimeMs": 68587143.63987501,
+    "items": [
+      "Don’t Allow",
+      "Allow"
+    ],
+    "runnerMainThreadBusy": false,
+    "message": "“VoiceOver Fixture” Would Like to Send You Notifications"
+  }
+}

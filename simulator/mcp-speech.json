@@ -1,0 +1,15 @@
+{
+  "isError": false,
+  "structuredContent": {
+    "action": "speech",
+    "enabled": true,
+    "dispatched": false,
+    "speechAfter": "First stop Button"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "VoiceOver: on\nDispatched: no\nSpeech after: First stop Button"
+    }
+  ]
+}

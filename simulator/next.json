@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "data": {
+    "action": "next",
+    "enabled": true,
+    "dispatched": true,
+    "speechBefore": "First stop Button",
+    "speechAfter": "Second stop Button"
+  }
+}

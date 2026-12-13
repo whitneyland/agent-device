@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "startedAt": "2026-12-13T18:14:17.779Z",
+  "finishedAt": "2026-12-13T18:25:51.207Z",
+  "refs": {
+    "base": "origin/main",
+    "head": "ef1888e97b5e19915098105d86362ace3d5910b7",
+    "resolvedBase": "1aa45bdb483388ffb33d49f7bd15e5aa6589baba",
+    "resolvedHead": "ef1888e97b5e19915098105d86362ace3d5910b7",
+    "mergeBase": "1aa45bdb483388ffb33d49f7bd15e5aa6589baba"
+  },
+  "status": "passed",
+  "exitCode": 0,
+  "exactCommit": true,
+  "checkoutChanged": false,
+  "results": [
+    {
+      "id": "format",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 785
+    },
+    {
+      "id": "lint",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 2820
+    },
+    {
+      "id": "typecheck",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 703
+    },
+    {
+      "id": "test-app-typecheck",
+      "status": "skipped"
+    },
+    {
+      "id": "test-app-security",
+      "status": "skipped"
+    },
+    {
+      "id": "layering",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 38122
+    },
+    {
+      "id": "di-seams",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 2345
+    },
+    {
+      "id": "fallow",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 5216
+    },
+    {
+      "id": "native-dupes",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 510
+    },
+    {
+      "id": "native-dupes-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 4006
+    },
+    {
+      "id": "mcp-metadata",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 436
+    },
+    {
+      "id": "build",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 16552
+    },
+    {
+      "id": "package",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 77554
+    },
+    {
+      "id": "integration-node",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 36758
+    },
+    {
+      "id": "macos-coverage",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1203
+    },
+    {
+      "id": "ios-snapshot-differential",
+      "status": "skipped"
+    },
+    {
+      "id": "vitest-related",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 51413,
+      "tests": [
+        {
+          "passed": 498,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "unit",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 293242,
+      "tests": [
+        {
+          "passed": 25970,
+          "failed": 0,
+          "skipped": 10,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "unit-ci",
+      "status": "skipped"
+    },
+    {
+      "id": "coverage",
+      "status": "skipped"
+    },
+    {
+      "id": "coverage-crap",
+      "status": "skipped"
+    },
+    {
+      "id": "provider-integration",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 39684,
+      "tests": [
+        {
+          "passed": 359,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "integration-progress",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1205
+    },
+    {
+      "id": "swift-runner-ios",
+      "status": "skipped"
+    },
+    {
+      "id": "swift-runner-macos",
+      "status": "skipped"
+    },
+    {
+      "id": "swift-runner-tvos",
+      "status": "skipped"
+    },
+    {
+      "id": "swift-runner-visionos",
+      "status": "skipped"
+    },
+    {
+      "id": "swift-runner-watchos",
+      "status": "skipped"
+    },
+    {
+      "id": "android-helpers",
+      "status": "skipped"
+    },
+    {
+      "id": "macos-helper",
+      "status": "skipped"
+    },
+    {
+      "id": "web-smoke",
+      "status": "skipped"
+    },
+    {
+      "id": "replay-compat",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 649
+    },
+    {
+      "id": "daemon-wire-compat",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 2638
+    },
+    {
+      "id": "affected-selector",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 19878
+    },
+    {
+      "id": "gate-manifest",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 804
+    },
+    {
+      "id": "gate-manifest-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 3032
+    },
+    {
+      "id": "depgraph",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 9983
+    },
+    {
+      "id": "tmpdir-leaks",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 512
+    },
+    {
+      "id": "tmpdir-leaks-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 7580,
+      "tests": [
+        {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        },
+        {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        },
+        {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "coverage-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 3361
+    },
+    {
+      "id": "coverage-crap-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 10184
+    },
+    {
+      "id": "wire-compat-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 748
+    },
+    {
+      "id": "production-exports",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1191
+    },
+    {
+      "id": "bundle-owner-files",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 529
+    },
+    {
+      "id": "freerange",
+      "status": "skipped"
+    },
+    {
+      "id": "fixture-cache",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 2030
+    },
+    {
+      "id": "fixture-fallback",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 6215
+    },
+    {
+      "id": "command-docs",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1444,
+      "tests": [
+        {
+          "passed": 36,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "adr-citations",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1040,
+      "tests": [
+        {
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "capabilities-matrix",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 2253,
+      "tests": [
+        {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0,
+          "pending": 0,
+          "failedModules": 0,
+          "unhandledErrors": 0
+        }
+      ]
+    },
+    {
+      "id": "docs-links",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 6636
+    },
+    {
+      "id": "docs-prose",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 939
+    },
+    {
+      "id": "agent-guidance",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 792
+    },
+    {
+      "id": "pr-body",
+      "status": "skipped"
+    },
+    {
+      "id": "xctest-selection",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 661
+    },
+    {
+      "id": "runner-error-codes",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 510
+    },
+    {
+      "id": "packaged-runner-swift",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 7845
+    },
+    {
+      "id": "maestro-conformance",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 4450
+    },
+    {
+      "id": "maestro-differential",
+      "status": "skipped"
+    },
+    {
+      "id": "maestro-regenerate",
+      "status": "skipped"
+    },
+    {
+      "id": "fuzz-parsers",
+      "status": "skipped"
+    },
+    {
+      "id": "mutation",
+      "status": "skipped"
+    },
+    {
+      "id": "mutation-affected",
+      "status": "skipped"
+    },
+    {
+      "id": "mutation-check",
+      "status": "skipped"
+    },
+    {
+      "id": "mutation-model",
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 24417
+    },
+    {
+      "id": "concurrency-torture",
+      "status": "skipped"
+    },
+    {
+      "id": "replay-ios",
+      "status": "skipped"
+    },
+    {
+      "id": "replay-ios-device",
+      "status": "skipped"
+    },
+    {
+      "id": "replay-macos",
+      "status": "skipped"
+    },
+    {
+      "id": "replay-linux",
+      "status": "skipped"
+    },
+    {
+      "id": "linux-command-evidence",
+      "status": "skipped"
+    },
+    {
+      "id": "replay-android",
+      "status": "skipped"
+    }
+  ]
+}

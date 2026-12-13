@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "data": {
+    "action": "status",
+    "enabled": true,
+    "dispatched": false
+  }
+}

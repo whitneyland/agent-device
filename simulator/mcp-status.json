@@ -1,0 +1,14 @@
+{
+  "isError": false,
+  "structuredContent": {
+    "action": "status",
+    "enabled": true,
+    "dispatched": false
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "VoiceOver: on\nDispatched: no"
+    }
+  ]
+}

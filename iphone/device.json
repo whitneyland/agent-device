@@ -1,0 +1,7 @@
+{
+  "platform": "ios",
+  "kind": "device",
+  "model": "iPhone 16 Pro Max",
+  "osVersion": "27.2.1",
+  "appBundleId": "com.whitneyland.agentdevice.voiceoverfixture"
+}

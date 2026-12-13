@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "data": {
+    "currentUptimeMs": 68473764.02412501,
+    "message": "VoiceOver Gestures",
+    "items": [
+      "OK"
+    ],
+    "runnerMainThreadBusy": false
+  }
+}

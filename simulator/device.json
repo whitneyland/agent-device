@@ -1,0 +1,7 @@
+{
+  "platform": "ios",
+  "kind": "simulator",
+  "model": "iPhone 17 Pro",
+  "osVersion": "27.0",
+  "appBundleId": "com.whitneyland.agentdevice.voiceoverfixture"
+}

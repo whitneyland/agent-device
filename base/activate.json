@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_ARGS",
+    "message": "Unknown command.",
+    "hint": "Fix the command arguments; run help <command> for usage."
+  }
+}
