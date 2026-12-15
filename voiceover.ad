@@ -1,0 +1,11 @@
+context platform=ios device="YOUR_IPHONE" kind=device theme=unknown
+open "com.whitneyland.agentdevice.voiceoverfixture"
+voiceover "status"
+voiceover "speech"
+voiceover "next"
+voiceover "speech"
+voiceover "activate"
+voiceover "previous"
+voiceover "speech"
+# agent-device:target-v1 {"role":"window","label":"First stop","ancestry":[{"role":"application","label":"VoiceOver Fixture"}],"sibling":0,"viewportOrder":0,"rect":{"x":0,"y":0,"width":440,"height":956},"verification":"verified"}
+wait "label=\"First stop\"" 6000

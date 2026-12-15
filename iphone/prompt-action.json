@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "data": {
+    "action": "activate",
+    "enabled": true,
+    "dispatched": true,
+    "speechBefore": "Request notifications Button"
+  }
+}

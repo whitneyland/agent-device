@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "platform": "ios",
+    "action": "press",
+    "key": "right",
+    "modifiers": [
+      "control",
+      "option"
+    ],
+    "message": "Keyboard key pressed"
+  }
+}

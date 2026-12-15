@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "total": 1,
+    "executed": 1,
+    "totalDurationMs": 1402,
+    "results": [
+      {
+        "step": 1,
+        "command": "voiceover",
+        "ok": true,
+        "data": {
+          "action": "next",
+          "enabled": true,
+          "dispatched": true,
+          "speechBefore": "First stop Button",
+          "speechAfter": "Second stop Button"
+        },
+        "durationMs": 1402
+      }
+    ]
+  }
+}

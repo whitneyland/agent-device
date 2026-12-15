@@ -1,0 +1,13 @@
+{
+  "success": false,
+  "error": {
+    "code": "COMMAND_FAILED",
+    "message": "VoiceOver is disabled. Turn it on in Accessibility settings before sending input.",
+    "hint": "Read the diagnostics log for the failing step.",
+    "details": {
+      "reason": "voiceover_disabled",
+      "dispatched": "no",
+      "runnerErrorCode": "VOICEOVER_DISABLED"
+    }
+  }
+}
