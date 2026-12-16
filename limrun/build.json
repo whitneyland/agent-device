@@ -1,0 +1,15 @@
+{
+  "source": "1cc69208709387e1c4024f2ddf5f61faf6450d6e",
+  "cliSha256": "f3cfbf723c647a8d3fa076bed9093b1bd5aba6b5f27963a4f7769690fb44be41",
+  "runnerXcode": "2700",
+  "runnerSha256": "dd145adbc7fffaac3cd2eac253742cce4522f48f6645e26885c5b4bfe02044e4",
+  "pluginSha256": "4990dc54a6b922225e1ff982e2078c2e6fb34904cc0f29c8d569770dd03a2005",
+  "fixtureSha256": "ccd924a00fadb860e597679c571c84c4b9f4abb09ec67bd1820b8a3b91a5e89b",
+  "target": {
+    "provider": "limrun",
+    "model": "iPhone 16 Pro",
+    "osVersion": "27.2"
+  },
+  "allocated": "2026-12-15T17:52:39.819Z",
+  "deleted": "2026-12-15T17:56:23.954Z"
+}
